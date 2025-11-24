@@ -1,0 +1,27 @@
+[monitor]
+# Health endpoint URL to check
+health_endpoint_url = "https://localhost:8080/health"
+
+# Interval between health checks (in seconds)
+check_interval = 3
+
+# Request timeout (in seconds)
+request_timeout = 1
+
+# Number of consecutive failures before marking as down
+failure_threshold = 0.5
+
+[report]
+# Output path for HTML report
+output_path = "downtime_report.html"
+
+# Generate report periodically (in seconds, 0 to disable)
+periodic_report_interval = 0
+
+[metrics]
+# Recovery Time Objective (RTO) - Maximum acceptable downtime in seconds
+rto_threshold = 300
+
+# Recovery Point Objective (RPO) - Maximum acceptable data loss time in seconds
+rpo_threshold = 60
+
